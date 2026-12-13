@@ -1,0 +1,14 @@
+{
+  "command": "dev",
+  "root": "E:/React js",
+  "configFile": null,
+  "mode": "development",
+  "pid": 26708,
+  "startTime": "win32:639327399954236732",
+  "urls": {
+    "local": [
+      "http://localhost:5173/"
+    ],
+    "network": []
+  }
+}
